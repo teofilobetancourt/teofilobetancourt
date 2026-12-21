@@ -30,24 +30,28 @@ Desarrollador Full Stack, IA y automatización. Construyo sistemas web, APIs, ap
 <td width="50%" valign="top"><a href="https://teofilobetancourt.github.io/#p=centro-control"><img src="https://teofilobetancourt.github.io/img/centro-control.jpg" alt="Centro de control"></a><br><b>🛰️ Centro de control</b><br><sub>Monitoreo en tiempo real de todas las taquillas del país: ventas, alertas, liquidaciones, flota y bitácora.<br><code>Next.js</code> <code>TypeScript</code> <code>Firebase</code></sub></td>
 </tr>
 <tr>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=entretenimiento"><img src="https://teofilobetancourt.github.io/img/entretenimiento.jpg" alt="Entretenimiento a bordo"></a><br><b>🎬 Entretenimiento a bordo</b><br><sub>Películas, series, música y Zona Niños por el Wi-Fi del bus, sin cuentas ni apps; "Mi viaje" muestra cuánto falta para llegar.<br><code>JavaScript</code> <code>HLS</code> <code>PWA</code> <code>Docker</code></sub></td>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=tbnfiscal"><img src="https://teofilobetancourt.github.io/img/tbnfiscal.jpg" alt="TBN Fiscal"></a><br><b>🧾 TBN Fiscal — Facturación SENIAT</b><br><sub>SaaS propio de facturación fiscal multi-taquilla: comprobantes, facturas con IVA, $ y Bs con tasa BCV y Libro de Ventas.<br><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>IA</code></sub></td>
+</tr>
+<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=artisany"><img src="https://teofilobetancourt.github.io/img/artisany.jpg" alt="Artisany"></a><br><b>🧁 Artisany Contable</b><br><sub>App en uso diario para un negocio de alimentos: ventas, pedidos, nómina, caja, inventario y clientes.<br><code>JavaScript</code> <code>Firebase</code> <code>PWA</code></sub></td>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=wallet-bot"><img src="https://teofilobetancourt.github.io/img/wallet.jpg" alt="Wallet bot"></a><br><b>📈 Wallet de bots de trading</b><br><sub>App móvil para monitorear y controlar en vivo una flota de bots de trading.<br><code>React Native</code> <code>Expo</code> <code>Firebase</code> <code>Python</code></sub></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=gimnasio"><img src="https://teofilobetancourt.github.io/img/gimnasio.jpg" alt="Gimnasio"></a><br><b>🏋️ Gestión de gimnasio</b> · <a href="https://github.com/teofilobetancourt/sistema-gimnasio-TBN">código</a><br><sub>Miembros, caja en $ y Bs con tasa BCV, recibos PDF, entradas con carnet QR.<br><code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Vercel</code></sub></td>
-<td valign="top"><a href="https://teofilobetancourt.github.io/#p=skyncare"><img src="https://teofilobetancourt.github.io/img/skyncare.jpg" alt="Skyncare"></a><br><b>💄 Skyncare</b> · <a href="https://github.com/teofilobetancourt/sistema-de-venta-skyncare-next">código</a><br><sub>Tienda de cosmética con catálogo, carrito, checkout y portal B2B para mayoristas.<br><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Motion</code></sub></td>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=skyncare"><img src="https://teofilobetancourt.github.io/img/skyncare.jpg" alt="Skyncare"></a><br><b>💄 Skyncare</b> · <a href="https://github.com/teofilobetancourt/sistema-de-venta-skyncare-next">código</a><br><sub>Ecommerce de cosmética: catálogo, carrito, checkout con pago con tarjeta y portal B2B para mayoristas.<br><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Motion</code></sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://teofilobetancourt.github.io/#p=ukin"><img src="https://teofilobetancourt.github.io/img/ukin.jpg" alt="Ukin Store"></a><br><b>⚡ Ukin Store</b><br><sub>Tienda premium de movilidad eléctrica: colección con filtros, accesorios y concierge.<br><code>Next.js</code> <code>React</code> <code>Tailwind</code> <code>TypeScript</code></sub></td>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=ukin"><img src="https://teofilobetancourt.github.io/img/ukin.jpg" alt="Ukin Store"></a><br><b>⚡ Ukin Store</b><br><sub>Ecommerce premium de movilidad eléctrica: colección con filtros, accesorios y concierge.<br><code>Next.js</code> <code>React</code> <code>Tailwind</code> <code>TypeScript</code></sub></td>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=comite"><img src="https://teofilobetancourt.github.io/img/comite.jpg" alt="Comitê Voz do Prédio"></a><br><b>🏢 Comitê Voz do Prédio</b> · <a href="https://teofilobetancourt.github.io/comite-voz-do-predio-demo/">demo</a><br><sub>Gestión transparente de condominio: boletos, debates, votaciones y documentos.<br><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=tbn-security"><img src="https://teofilobetancourt.github.io/img/tbn-security-mini.jpg" alt="TBN Security"></a><br><b>🛡️ TBN Security — Centinela</b><br><sub>Bug bounty automatizado: 16 cazadores vigilan más de 200 programas autorizados las 24 horas.<br><code>Python</code> <code>Linux</code> <code>Telegram</code> <code>Burp Suite</code></sub></td>
-<td valign="top"><a href="https://teofilobetancourt.github.io/#p=plantillas"><img src="https://teofilobetancourt.github.io/img/plantillas.jpg" alt="Plantillas"></a><br><b>🛍️ Plantillas de tiendas</b><br><sub>Cuatro sitios listos para adaptar a cada cliente: tecnología, tienda general, gimnasio y yogures.<br><code>React</code> <code>Vite</code> <code>TypeScript</code></sub></td>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=plantillas"><img src="https://teofilobetancourt.github.io/img/plantillas.jpg" alt="Plantillas"></a><br><b>🛍️ Plantillas Ecommerce</b><br><sub>Ecommerce listos para cada cliente, con carrito, checkout y pago con tarjeta, PayPal o billetera: tecnología, general y gourmet.<br><code>React</code> <code>Vite</code> <code>TypeScript</code></sub></td>
 </tr>
 </table>
 
-<p align="center"><a href="https://teofilobetancourt.github.io/#proyectos"><b>Ver los 21 proyectos en el portafolio →</b></a></p>
+<p align="center"><a href="https://teofilobetancourt.github.io/#proyectos"><b>Ver los 23 proyectos en el portafolio →</b></a></p>
 
 ## 💼 Experiencia
 
