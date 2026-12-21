@@ -49,9 +49,13 @@ Desarrollador Full Stack, IA y automatización. Construyo sistemas web, APIs, ap
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=tbn-security"><img src="https://teofilobetancourt.github.io/img/tbn-security-mini.jpg" alt="TBN Security"></a><br><b>🛡️ TBN Security — Centinela</b><br><sub>Bug bounty automatizado: 16 cazadores vigilan más de 200 programas autorizados las 24 horas.<br><code>Python</code> <code>Linux</code> <code>Telegram</code> <code>Burp Suite</code></sub></td>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=plantillas"><img src="https://teofilobetancourt.github.io/img/plantillas.jpg" alt="Plantillas"></a><br><b>🛍️ Plantillas Ecommerce</b><br><sub>Ecommerce listos para cada cliente, con carrito, checkout y pago con tarjeta, PayPal o billetera: tecnología, general y gourmet.<br><code>React</code> <code>Vite</code> <code>TypeScript</code></sub></td>
 </tr>
+<tr>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=filo-atomico"><img src="https://teofilobetancourt.github.io/img/filo-atomico.jpg" alt="Filo Atómico"></a><br><b>⚔️ Filo Atómico</b> · juego<br><sub>Acción 3D en el navegador: Ryn, espadachina de plasma, contra un coloso que lanza hasta bombas nucleares. Bloquea en el instante justo y devuelve el golpe. En desarrollo.<br><code>Three.js</code> <code>WebGL</code> <code>JavaScript</code></sub></td>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=puerta"><img src="https://teofilobetancourt.github.io/img/puerta-mini.jpg" alt="Puerta"></a><br><b>🔐 Puerta — entrada segura</b><br><sub>Todas las visitas entran por una sola puerta con conexión cifrada y van directo al sistema que buscan; cada sistema queda separado de los demás.<br><code>Seguridad</code> <code>HTTPS</code> <code>Servidores</code></sub></td>
+</tr>
 </table>
 
-<p align="center"><a href="https://teofilobetancourt.github.io/#proyectos"><b>Ver los 23 proyectos en el portafolio →</b></a></p>
+<p align="center"><a href="https://teofilobetancourt.github.io/#proyectos"><b>Ver los 25 proyectos en el portafolio →</b></a></p>
 
 ## 💼 Experiencia
 
