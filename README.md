@@ -61,7 +61,7 @@ Desarrollador Full Stack, IA y automatización. Construyo sistemas web, APIs, ap
 
 | Rol | Empresa | Período |
 |---|---|---|
-| **CEO & Fundador** | TBN SoftCode — software, apps, agentes de IA y ciberseguridad para clientes en Brasil, Argentina y Venezuela | Actualidad |
+| **CEO & Fundador** | TBN SoftCode (fundada en 2025) — software, apps, agentes de IA y ciberseguridad para clientes en Brasil, Argentina y Venezuela | 2025 — |
 | **CTO & Lead Developer** | Expresos del Mar — venta de boletos, taquilla, flota, centro de control y auditoría | 2026 — |
 | **CTO** | EVFMX Brasil · UKIN Electric — plataforma EVFMX, Ukin Store y tiendas oficiales en Mercado Libre | 2026 — |
 | **Backend Developer** | Reliabytics — microservicios y APIs para inspección industrial (Python, FastAPI, PostgreSQL, MySQL) | 2023 — 2026 |
