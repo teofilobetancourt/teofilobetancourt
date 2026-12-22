@@ -2,12 +2,12 @@
 
 # Teófilo Betancourt
 
-**CEO de TBN SoftCode** · **CTO de Expresos del Mar · EVFMX Brasil**
+**CEO de TBN SoftCode** · **CTO de Expresos del Mar · EVFMX Brasil · Artisany Anz**
 
 Desarrollador Full Stack, IA y automatización. Construyo sistemas, páginas web, apps y asistentes con IA que empresas reales usan todos los días.<br>
 <sub>🇻🇪 🇧🇷 🇦🇷 🇵🇾 &nbsp;Programador en Venezuela, Brasil, Argentina y Paraguay · Disponible para proyectos · ES / PT / EN</sub>
 
-<sub><i>EN — Full Stack, AI & automation developer. CEO of TBN SoftCode, CTO of Expresos del Mar and EVFMX Brasil. I build systems, websites, apps and AI assistants that real companies use every day.</i></sub><br>
+<sub><i>EN — Full Stack, AI & automation developer. CEO of TBN SoftCode, CTO of Expresos del Mar, EVFMX Brasil and Artisany Anz. I build systems, websites, apps and AI assistants that real companies use every day.</i></sub><br>
 <sub><i>PT — Desenvolvedor Full Stack, IA e automação. Construo sistemas, sites, apps e assistentes com IA que empresas reais usam todos os dias.</i></sub>
 
 <br>
@@ -67,6 +67,7 @@ Desarrollador Full Stack, IA y automatización. Construyo sistemas, páginas web
 | **CEO & Fundador** | TBN SoftCode (fundada en 2025) — software, apps, agentes de IA y ciberseguridad para clientes en Venezuela, Brasil, Argentina y Paraguay | 2025 — |
 | **CTO & Lead Developer** | Expresos del Mar — venta de boletos, taquilla, flota, centro de control y auditoría | 2026 — |
 | **CTO** | EVFMX Brasil · UKIN Electric — plataforma EVFMX, Ukin Store y tiendas oficiales en Mercado Libre | 2026 — |
+| **CTO** | Artisany Anz — toda la plataforma: app de gestión, app de pedidos para clientes y asistentes con IA | 2026 — |
 | **Backend Developer** | Reliabytics — microservicios y APIs para inspección industrial (Python, FastAPI, PostgreSQL, MySQL) | 2023 — 2026 |
 | **Full Stack, IA & Automatización** | Freelance · Security Researcher en HackerOne | 2021 — |
 
