@@ -30,32 +30,35 @@ Desarrollador Full Stack, IA y automatización. Construyo sistemas, páginas web
 <td width="50%" valign="top"><a href="https://teofilobetancourt.github.io/#p=centro-control"><img src="https://teofilobetancourt.github.io/img/centro-control.jpg" alt="Centro de control"></a><br><b>🛰️ Centro de control</b><br><sub>Panel de dirección que reúne en una sola pantalla la operación de todas las taquillas del país: ventas en tiempo real, salidas del día, ocupación de la flota y cierres por turno. Las alertas automáticas señalan lo que requiere atención, para decidir a tiempo y con datos.</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://teofilobetancourt.github.io/#p=entretenimiento"><img src="https://teofilobetancourt.github.io/img/entretenimiento.jpg" alt="Entretenimiento a bordo"></a><br><b>🎬 Entretenimiento a bordo</b><br><sub>Plataforma de entretenimiento para los pasajeros de Expresos del Mar: películas, series, música y zona infantil desde el Wi-Fi del autobús, sin registrarse ni descargar nada. "Mi viaje" muestra cuánto falta para llegar en más de 200 rutas. Un valor agregado que mejora la experiencia a bordo.</sub></td>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=entretenimiento"><img src="https://teofilobetancourt.github.io/img/entretenimiento.jpg" alt="Entretenimiento a bordo"></a><br><b>🎬 Entretenimiento a bordo</b><br><sub>Plataforma de entretenimiento para los pasajeros de Expresos del Mar: películas, series, música y zona infantil desde el Wi-Fi del autobús, sin descargar nada. El pasajero entra con el QR de su boleto o su cédula. "Mi viaje" muestra cuánto falta para llegar en más de 200 rutas. Un valor agregado que mejora la experiencia a bordo.</sub></td>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=tbnfiscal"><img src="https://teofilobetancourt.github.io/img/tbnfiscal.jpg" alt="TBN Fiscal"></a><br><b>🧾 TBN Fiscal — Facturación SENIAT</b><br><sub>Sistema de facturación fiscal para líneas de transporte en Venezuela. Emite comprobantes y facturas con IVA en dólares y bolívares, gestiona notas de crédito y cierres de caja, y prepara el Libro de Ventas para el SENIAT.</sub></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=artisany"><img src="https://teofilobetancourt.github.io/img/artisany.jpg" alt="Artisany"></a><br><b>🧁 Artisany Contable</b><br><sub>Aplicación de gestión para un negocio de alimentos, en uso diario. Reúne ventas, pedidos, inventario, nómina, caja y clientes en el celular, y muestra la ganancia de cada quincena sin hojas de cálculo.</sub></td>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=artisany-pedir"><img src="https://teofilobetancourt.github.io/img/artisany-pedir.jpg" alt="Pedir Artisany"></a><br><b>🍓 Pedir Artisany — App para clientes</b><br><sub>Aplicación de pedidos para los clientes de una marca de yogur artesanal. Cada persona arma su vaso paso a paso, conoce el precio al momento y recibe ayuda de una asistente con IA. El pedido llega directo al negocio.</sub></td>
+</tr>
+<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=wallet-bot"><img src="https://teofilobetancourt.github.io/img/wallet.jpg" alt="Wallet bot"></a><br><b>📈 Wallet de bots de trading</b><br><sub>Aplicación móvil para supervisar sistemas de inversión automatizados. Muestra en vivo el valor del portafolio, el rendimiento de cada estrategia y las operaciones realizadas, y permite pausar o reactivar cualquiera con un toque. (Video con datos de ejemplo.)</sub></td>
-</tr>
-<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=gimnasio"><img src="https://teofilobetancourt.github.io/img/gimnasio.jpg" alt="Gimnasio"></a><br><b>🏋️ Gestión de gimnasio</b><br><sub>Sistema de administración para gimnasios. Controla miembros, pagos y vencimientos, registra la entrada con carnet QR y emite recibos en PDF, con cobros en dólares y bolívares.</sub></td>
+</tr>
+<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=skyncare"><img src="https://teofilobetancourt.github.io/img/skyncare.jpg" alt="Skyncare"></a><br><b>💄 Skyncare</b><br><sub>Tienda en línea de cosmética que atiende dos mercados en un mismo sitio: el cliente final compra con carrito y pantalla de pago con tarjeta, y los mayoristas acceden a su propio portal con precios profesionales y niveles de socio.</sub></td>
-</tr>
-<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=ukin"><img src="https://teofilobetancourt.github.io/img/ukin.jpg" alt="Ukin Store"></a><br><b>⚡ Ukin Store</b><br><sub>Tienda en línea premium de movilidad eléctrica y bienestar. Combina catálogo con filtros, bolsa de compras y atención personalizada para agendar demostraciones privadas, con un diseño elegante pensado para productos de alto valor.</sub></td>
+</tr>
+<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=comite"><img src="https://teofilobetancourt.github.io/img/comite.jpg" alt="Comitê Voz do Prédio"></a><br><b>🏢 Comitê Voz do Prédio</b> · <a href="https://teofilobetancourt.github.io/comite-voz-do-predio-demo/">demo</a><br><sub>Portal de gestión transparente para condominios. Los vecinos consultan sus cuentas, debaten propuestas, votan en línea y acceden a los documentos del edificio desde el celular.</sub></td>
-</tr>
-<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=tbn-security"><img src="https://teofilobetancourt.github.io/img/tbn-security-mini.jpg" alt="TBN Security"></a><br><b>🛡️ TBN Security — Centinela</b><br><sub>Sistema de vigilancia digital que busca fallas de seguridad las 24 horas en más de 200 programas que autorizan su revisión. Comprueba cada hallazgo para descartar falsas alarmas y avisa de inmediato, para corregir el problema antes de que alguien lo aproveche.</sub></td>
-<td valign="top"><a href="https://teofilobetancourt.github.io/#p=plantillas"><img src="https://teofilobetancourt.github.io/img/plantillas.jpg" alt="Plantillas"></a><br><b>🛍️ Plantillas Ecommerce</b><br><sub>Colección de tiendas en línea listas para personalizar con la marca de cada cliente: tecnología, tienda general y gourmet con venta al por mayor, además de una página para gimnasios. Incluyen catálogo, carrito y pantalla de pago.</sub></td>
 </tr>
 <tr>
+<td valign="top"><a href="https://teofilobetancourt.github.io/#p=plantillas"><img src="https://teofilobetancourt.github.io/img/plantillas.jpg" alt="Plantillas"></a><br><b>🛍️ Plantillas Ecommerce</b><br><sub>Colección de tiendas en línea listas para personalizar con la marca de cada cliente: tecnología, tienda general y gourmet con venta al por mayor, además de una página para gimnasios. Incluyen catálogo, carrito y pantalla de pago.</sub></td>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=filo-atomico"><img src="https://teofilobetancourt.github.io/img/filo-atomico.jpg" alt="Filo Atómico"></a><br><b>⚔️ Filo Atómico</b> · juego<br><sub>Videojuego de acción en 3D que se juega directamente en el navegador, sin instalar nada. Controlas a Ryn, una espadachina de plasma, frente a SOL-9, un coloso de ataques devastadores: bloquea en el instante exacto y devuélvele el golpe.</sub></td>
+</tr>
+<tr>
 <td valign="top"><a href="https://teofilobetancourt.github.io/#p=puerta"><img src="https://teofilobetancourt.github.io/img/puerta-mini.jpg" alt="Puerta"></a><br><b>🔐 Puerta — entrada segura</b><br><sub>Acceso único y seguro para todos los sistemas de una empresa en internet. Protege cada conexión con cifrado y dirige a cada visitante al servicio que necesita.</sub></td>
 </tr>
 </table>
 
-<p align="center"><a href="https://teofilobetancourt.github.io/#proyectos"><b>Ver los 25 proyectos en el portafolio →</b></a></p>
+<p align="center"><a href="https://teofilobetancourt.github.io/#proyectos"><b>Ver los 26 proyectos en el portafolio →</b></a></p>
 
 ## 💼 Experiencia
 
