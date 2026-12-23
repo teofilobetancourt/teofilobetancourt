@@ -70,6 +70,9 @@ Desarrollador Full Stack, IA y automatización. Construyo sistemas, páginas web
 | **CTO** | Artisany Anz — toda la plataforma: app de gestión, app de pedidos para clientes y asistentes con IA | 2026 — |
 | **Backend Developer** | Reliabytics — microservicios y APIs para inspección industrial (Python, FastAPI, PostgreSQL, MySQL) | 2023 — 2026 |
 | **Full Stack, IA & Automatización** | Freelance · Security Researcher en HackerOne | 2021 — |
+| **Programador** | Sistemas de gestión, páginas web, apps y automatización | 10+ años |
+| **Técnico en computación, redes y electrónica** | Configuración, mantenimiento y reparación de computadoras, redes Cisco y servidores | 11 años |
+| **Técnico en minería cripto** | Configuración, optimización y monitoreo de Antminer (ASIC) y equipos multi-GPU | — |
 
 ## 🧰 Stack
 
