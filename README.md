@@ -72,7 +72,7 @@ Desarrollador Full Stack, IA y automatización. Construyo sistemas, páginas web
 | **Full Stack, IA & Automatización** | Freelance · Security Researcher en HackerOne | 2021 — |
 | **Programador** | Sistemas de gestión, páginas web, apps y automatización | 10+ años |
 | **Técnico en computación, redes y electrónica** | Configuración, mantenimiento y reparación de computadoras, redes Cisco y servidores | 11 años |
-| **Técnico en minería cripto** | Configuración, optimización y monitoreo de Antminer (ASIC) y equipos multi-GPU | — |
+| **Técnico en minería cripto** | Instalación y configuración de Antminer (ASIC) y equipos multi-GPU: pools, software para reducir el ruido, optimización y monitoreo | 2018 — |
 
 ## 🧰 Stack
 
